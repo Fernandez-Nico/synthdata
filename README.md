@@ -56,7 +56,7 @@ INSERT INTO usuarios (id, nombre, apellido, email, edad, rol, creado_en) VALUES
 git clone https://github.com/Fernandez-Nico/synthdata.git
 cd synthdata
 
-# [Sustituye esta línea por tu comando de compilación o ejecución]
+python --version  # Requiere Python 3.10 o superior
 ```
 
 ---
