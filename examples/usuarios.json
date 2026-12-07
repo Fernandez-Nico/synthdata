@@ -1,0 +1,10 @@
+{
+  "table": "usuarios",
+  "fields": {
+    "id": { "type": "int", "min": 1, "max": 100000 },
+    "nombre": { "type": "enum", "values": ["Lucia", "Carlos", "Mateo", "Sofia", "Diego"] },
+    "edad": { "type": "int", "min": 18, "max": 75 },
+    "activo": { "type": "bool" },
+    "rol": { "type": "enum", "values": ["admin", "editor", "viewer"] }
+  }
+}
